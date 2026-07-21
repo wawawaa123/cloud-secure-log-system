@@ -1,0 +1,230 @@
+{% extends "layout.html" %}
+
+{% block title %}
+About
+{% endblock %}
+
+{% block content %}
+
+<div class="row">
+
+    <div class="col-lg-4">
+
+        <div class="card h-100">
+
+            <div class="card-body text-center">
+
+                <img src="{{ url_for('static', filename='images/logo.png') }}"
+                     width="150"
+                     class="mb-4"
+                     alt="Lemon Secure Logo">
+
+                <h3>Lemon Secure</h3>
+
+                <p class="text-muted">
+
+                    Fresh Security.<br>
+                    Every Activity Logged.
+
+                </p>
+
+                <hr>
+
+                <span class="badge bg-dark">
+
+                    Version 1.0
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-8">
+
+        <div class="card mb-4">
+
+            <div class="card-header">
+
+                <i class="bi bi-info-circle-fill"></i>
+
+                Project Description
+
+            </div>
+
+            <div class="card-body">
+
+                <p>
+
+                    Lemon Secure merupakan aplikasi monitoring keamanan
+                    berbasis web yang dikembangkan menggunakan Flask.
+                    Sistem ini dirancang untuk mencatat aktivitas pengguna,
+                    melakukan autentikasi login,
+                    serta mengirimkan log ke Better Stack sebagai layanan
+                    cloud logging.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="card mb-4">
+
+            <div class="card-header">
+
+                <i class="bi bi-tools"></i>
+
+                Technology Stack
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="row text-center">
+
+                    <div class="col-md-4 mb-4">
+
+                        <i class="bi bi-filetype-py fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            Flask
+
+                        </h5>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <i class="bi bi-database-fill fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            SQLite
+
+                        </h5>
+
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+
+                        <i class="bi bi-cloud-fill fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            Better Stack
+
+                        </h5>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <i class="bi bi-bootstrap-fill fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            Bootstrap 5
+
+                        </h5>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <i class="bi bi-server fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            PythonAnywhere
+
+                        </h5>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <i class="bi bi-github fs-1"></i>
+
+                        <h5 class="mt-2">
+
+                            GitHub
+
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <i class="bi bi-person-badge-fill"></i>
+
+                Developer
+
+            </div>
+
+            <div class="card-body">
+
+                <table class="table">
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <td>Nazwa Azizah Harahap</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>University</th>
+
+                        <td>Universitas Malikussaleh</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Study Program</th>
+
+                        <td>Information Systems</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Course</th>
+
+                        <td>Information Security</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Project</th>
+
+                        <td>Lemon Secure</td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

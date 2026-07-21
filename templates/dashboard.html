@@ -1,58 +1,450 @@
-<!DOCTYPE html>
-<html lang="id">
+{% extends "layout.html" %}
 
-<head>
+{% block title %}
+Dashboard
+{% endblock %}
 
-<meta charset="UTF-8">
+{% block content %}
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ================= HERO ================= -->
 
-<title>Dashboard</title>
+<div class="hero">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <div class="row align-items-center">
 
-</head>
+        <div class="col-lg-8">
 
-<body class="bg-light">
+            <span class="text-uppercase fw-bold text-dark">
+                Lemon Secure Dashboard
+            </span>
 
-<div class="container mt-5">
+            <h2 class="mt-2">
 
-<div class="card shadow">
+                Welcome Back, {{ username }}
 
-<div class="card-body">
+            </h2>
 
-<h2>
+            <p>
 
-Halo, {{ username }} 👋
+                Monitor user activities, manage secure authentication,
+                and analyze cloud logging through a centralized security dashboard.
 
-</h2>
+            </p>
 
-<hr>
+        </div>
 
-<p>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
 
-Selamat datang di <b>Cloud Secure Log System</b>
+            <span class="badge bg-dark px-4 py-3">
 
-</p>
+                <i class="bi bi-shield-check"></i>
 
-<div class="alert alert-success">
+                Active Session
 
-Login berhasil.
+            </span>
 
-</div>
+        </div>
 
-<a href="/logout" class="btn btn-danger">
-
-Logout
-
-</a>
-
-</div>
+    </div>
 
 </div>
 
+<!-- ================= STATISTICS ================= -->
+
+<div class="row mt-4">
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="card h-100">
+
+            <div class="card-body stat-card">
+
+                <div class="icon-circle">
+
+                    <i class="bi bi-person-check-fill"></i>
+
+                </div>
+
+                <h6 class="mt-4">
+
+                    Login Status
+
+                </h6>
+
+                <h3>
+
+                    Active
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="card h-100">
+
+            <div class="card-body stat-card">
+
+                <div class="icon-circle">
+
+                    <i class="bi bi-cloud-check-fill"></i>
+
+                </div>
+
+                <h6 class="mt-4">
+
+                    Cloud Logger
+
+                </h6>
+
+                <h3>
+
+                    Connected
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="card h-100">
+
+            <div class="card-body stat-card">
+
+                <div class="icon-circle">
+
+                    <i class="bi bi-shield-lock-fill"></i>
+
+                </div>
+
+                <h6 class="mt-4">
+
+                    Security
+
+                </h6>
+
+                <h3>
+
+                    Secure
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-3 col-md-6 mb-4">
+
+        <div class="card h-100">
+
+            <div class="card-body stat-card">
+
+                <div class="icon-circle">
+
+                    <i class="bi bi-activity"></i>
+
+                </div>
+
+                <h6 class="mt-4">
+
+                    Total Events
+
+                </h6>
+
+                <h3>
+
+                    24
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </div>
 
-</body>
+<!-- ================= SYSTEM ================= -->
 
-</html>
+<div class="row">
+
+    <div class="col-lg-7">
+
+        <div class="card mb-4">
+
+            <div class="card-header">
+
+                <i class="bi bi-cpu"></i>
+
+                System Information
+
+            </div>
+
+            <div class="card-body">
+
+                <table class="table align-middle">
+
+                    <tr>
+
+                        <th>Project</th>
+
+                        <td>Lemon Secure</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Framework</th>
+
+                        <td>Flask</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Database</th>
+
+                        <td>SQLite</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Cloud Logging</th>
+
+                        <td>Better Stack Logtail</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Hosting</th>
+
+                        <td>PythonAnywhere</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Version</th>
+
+                        <td>1.0</td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-5">
+
+        <div class="card mb-4">
+
+            <div class="card-header">
+
+                <i class="bi bi-clock-history"></i>
+
+                Recent Activity
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>User Login</span>
+
+                    <span class="badge bg-success">
+
+                        Success
+
+                    </span>
+
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>Dashboard Viewed</span>
+
+                    <span class="badge bg-success">
+
+                        Logged
+
+                    </span>
+
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>Session Created</span>
+
+                    <span class="badge bg-success">
+
+                        Active
+
+                    </span>
+
+                </div>
+
+                <div class="d-flex justify-content-between">
+
+                    <span>Better Stack</span>
+
+                    <span class="badge bg-warning text-dark">
+
+                        Connected
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= SECURITY ================= -->
+
+<div class="card">
+
+    <div class="card-header">
+
+        <i class="bi bi-shield-fill-check"></i>
+
+        Security Overview
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="row text-center">
+
+            <div class="col-md-3 mb-3">
+
+                <div class="card border-0 shadow-sm">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-person-lock fs-1"></i>
+
+                        <h6 class="mt-3">
+
+                            Authentication
+
+                        </h6>
+
+                        <span class="badge bg-success">
+
+                            Enabled
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <div class="card border-0 shadow-sm">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-cloud-arrow-up fs-1"></i>
+
+                        <h6 class="mt-3">
+
+                            Cloud Log
+
+                        </h6>
+
+                        <span class="badge bg-success">
+
+                            Connected
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <div class="card border-0 shadow-sm">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-lock-fill fs-1"></i>
+
+                        <h6 class="mt-3">
+
+                            HTTPS
+
+                        </h6>
+
+                        <span class="badge bg-success">
+
+                            Secure
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3 mb-3">
+
+                <div class="card border-0 shadow-sm">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-database-check fs-1"></i>
+
+                        <h6 class="mt-3">
+
+                            Database
+
+                        </h6>
+
+                        <span class="badge bg-success">
+
+                            Protected
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -8,11 +8,19 @@ app.secret_key = "cloudlogproject"
 DATABASE = "database.db"
 
 
+# ===========================
+# DATABASE
+# ===========================
+
 def get_db():
     conn = sqlite3.connect(DATABASE)
     conn.row_factory = sqlite3.Row
     return conn
 
+
+# ===========================
+# LOGIN
+# ===========================
 
 @app.route("/", methods=["GET", "POST"])
 def login():
@@ -43,12 +51,12 @@ def login():
 
             session["username"] = user["username"]
 
-            # Kirim log login berhasil
             logger.info(
-                "Login berhasil",
+                "User login successful",
                 extra={
                     "username": username,
-                    "status": "success"
+                    "activity": "Login",
+                    "status": "Success"
                 }
             )
 
@@ -56,12 +64,12 @@ def login():
 
         else:
 
-            
             logger.warning(
-                "Login gagal",
+                "Failed login attempt",
                 extra={
                     "username": username,
-                    "status": "failed"
+                    "activity": "Login",
+                    "status": "Failed"
                 }
             )
 
@@ -70,17 +78,21 @@ def login():
     return render_template("login.html", error=error)
 
 
+# ===========================
+# DASHBOARD
+# ===========================
+
 @app.route("/dashboard")
 def dashboard():
 
     if "username" not in session:
         return redirect("/")
 
-    
     logger.info(
-        "Dashboard dibuka",
+        "Dashboard viewed",
         extra={
-            "username": session["username"]
+            "username": session["username"],
+            "activity": "Dashboard"
         }
     )
 
@@ -90,15 +102,117 @@ def dashboard():
     )
 
 
+# ===========================
+# PROFILE
+# ===========================
+
+@app.route("/profile")
+def profile():
+
+    if "username" not in session:
+        return redirect("/")
+
+    logger.info(
+        "Profile viewed",
+        extra={
+            "username": session["username"],
+            "activity": "Profile"
+        }
+    )
+
+    return render_template(
+        "profile.html",
+        username=session["username"]
+    )
+
+
+# ===========================
+# ACTIVITY LOG
+# ===========================
+
+@app.route("/activity")
+def activity():
+
+    if "username" not in session:
+        return redirect("/")
+
+    logger.info(
+        "Activity page viewed",
+        extra={
+            "username": session["username"],
+            "activity": "Activity Log"
+        }
+    )
+
+    return render_template(
+        "activity.html",
+        username=session["username"]
+    )
+
+
+# ===========================
+# MONITORING
+# ===========================
+
+@app.route("/monitoring")
+def monitoring():
+
+    if "username" not in session:
+        return redirect("/")
+
+    logger.info(
+        "Monitoring page viewed",
+        extra={
+            "username": session["username"],
+            "activity": "Monitoring"
+        }
+    )
+
+    return render_template(
+        "monitoring.html",
+        username=session["username"]
+    )
+
+
+# ===========================
+# ABOUT
+# ===========================
+
+@app.route("/about")
+def about():
+
+    if "username" not in session:
+        return redirect("/")
+
+    logger.info(
+        "About page viewed",
+        extra={
+            "username": session["username"],
+            "activity": "About"
+        }
+    )
+
+    return render_template(
+        "about.html",
+        username=session["username"]
+    )
+
+
+# ===========================
+# LOGOUT
+# ===========================
+
 @app.route("/logout")
 def logout():
 
     if "username" in session:
 
         logger.info(
-            "Logout",
+            "User logout",
             extra={
-                "username": session["username"]
+                "username": session["username"],
+                "activity": "Logout",
+                "status": "Success"
             }
         )
 
@@ -106,6 +220,10 @@ def logout():
 
     return redirect("/")
 
+
+# ===========================
+# MAIN
+# ===========================
 
 if __name__ == "__main__":
     app.run(debug=True)

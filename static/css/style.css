@@ -1,0 +1,445 @@
+/* ==========================================
+   LEMON SECURE
+   Theme : Lemon Yellow & Black
+   Author : Nazwa Azizah Harahap
+========================================== */
+
+:root{
+
+    --primary:#FAFFC7;
+    --primary-dark:#EEF5A8;
+    --black:#111111;
+    --gray:#6c757d;
+    --background:#f8f9fa;
+    --white:#ffffff;
+    --border:#ececec;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    transition:all .25s ease;
+
+}
+
+body{
+
+    background:var(--background);
+    color:var(--black);
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    min-height:100vh;
+
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+.navbar{
+
+    background:var(--black);
+    box-shadow:0 3px 15px rgba(0,0,0,.15);
+
+}
+
+.navbar-brand{
+
+    color:var(--primary)!important;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:.5px;
+
+}
+
+.nav-link{
+
+    color:white!important;
+    margin-left:10px;
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    color:var(--primary)!important;
+
+}
+
+/* ===========================
+          HERO
+=========================== */
+
+.hero{
+
+    margin-top:25px;
+    background:var(--primary);
+    border-radius:20px;
+    padding:35px;
+    border:1px solid #edf0c5;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.hero h2{
+
+    font-weight:700;
+    color:var(--black);
+
+}
+
+.hero p{
+
+    margin-top:10px;
+    color:#444;
+
+}
+
+/* ===========================
+          BADGE
+=========================== */
+
+.badge{
+
+    background:var(--black)!important;
+    color:var(--primary)!important;
+    padding:10px 18px;
+    border-radius:20px;
+
+}
+
+/* ===========================
+          CARD
+=========================== */
+
+.card{
+
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+
+}
+
+.card-header{
+
+    background:var(--black);
+    color:var(--primary);
+    padding:14px 20px;
+    font-weight:600;
+
+}
+
+/* ===========================
+      DASHBOARD CARD
+=========================== */
+
+.stat-card{
+
+    text-align:center;
+    padding:30px;
+
+}
+
+.stat-card h6{
+
+    margin-top:20px;
+    color:#666;
+    font-weight:600;
+
+}
+
+.stat-card h3{
+
+    margin-top:8px;
+    font-weight:bold;
+    color:var(--black);
+
+}
+
+/* ===========================
+      ICON
+=========================== */
+
+.icon-circle{
+
+    width:75px;
+    height:75px;
+
+    margin:auto;
+
+    background:var(--primary);
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 8px 20px rgba(250,255,199,.45);
+
+}
+
+.icon-circle i{
+
+    font-size:34px;
+    color:var(--black);
+
+}
+
+.card:hover .icon-circle{
+
+    transform:scale(1.08) rotate(8deg);
+
+}
+
+/* ===========================
+      TABLE
+=========================== */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table th{
+
+    width:220px;
+    color:#555;
+    font-weight:600;
+
+}
+
+.table td{
+
+    color:#222;
+
+}
+
+/* ===========================
+      LIST GROUP
+=========================== */
+
+.list-group-item{
+
+    border:none;
+    border-bottom:1px solid #ececec;
+    padding:15px;
+
+}
+
+.list-group-item:hover{
+
+    background:var(--primary);
+    padding-left:25px;
+
+}
+
+/* ===========================
+      FORM
+=========================== */
+
+.form-control{
+
+    border-radius:12px;
+    border:1px solid #ddd;
+    padding:12px;
+
+}
+
+.form-control:focus{
+
+    border-color:var(--primary-dark);
+    box-shadow:0 0 0 .2rem rgba(250,255,199,.45);
+
+}
+
+.input-group-text{
+
+    background:white;
+    border:1px solid #ddd;
+
+}
+
+/* ===========================
+      BUTTON
+=========================== */
+
+.btn{
+
+    border-radius:10px;
+
+}
+
+.btn-primary{
+
+    background:var(--black);
+    color:var(--primary);
+    border:none;
+    font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+    background:#222;
+    color:white;
+
+}
+
+.btn-danger{
+
+    border:none;
+
+}
+
+.btn-danger:hover{
+
+    background:#bb2d3b;
+
+}
+
+/* ===========================
+      PROFILE
+=========================== */
+
+.profile-avatar{
+
+    width:130px;
+    height:130px;
+
+    border-radius:50%;
+
+    background:var(--black);
+
+    color:var(--primary);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:45px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+      STATUS
+=========================== */
+
+.status-online{
+
+    color:#198754;
+    font-weight:bold;
+
+}
+
+.status-warning{
+
+    color:#ffc107;
+    font-weight:bold;
+
+}
+
+.status-danger{
+
+    color:#dc3545;
+    font-weight:bold;
+
+}
+
+/* ===========================
+      ALERT
+=========================== */
+
+.alert-success{
+
+    background:var(--primary);
+    color:var(--black);
+    border:none;
+
+}
+
+/* ===========================
+      FOOTER
+=========================== */
+
+.footer{
+
+    margin-top:60px;
+
+    background:var(--black);
+
+    color:var(--primary);
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.footer hr{
+
+    border-color:#333;
+
+}
+
+/* ===========================
+      SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--black);
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--primary);
+
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .navbar-brand{
+
+        font-size:20px;
+
+    }
+
+    .table th{
+
+        width:140px;
+
+    }
+
+}

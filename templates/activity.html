@@ -1,0 +1,298 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Activity Log
+{% endblock %}
+
+{% block content %}
+
+<div class="card mb-4">
+
+    <div class="card-header">
+
+        <i class="bi bi-clock-history"></i>
+
+        User Activity Log
+
+    </div>
+
+    <div class="card-body">
+
+        <p class="text-muted">
+
+            Halaman ini menampilkan riwayat aktivitas pengguna yang tercatat oleh sistem.
+
+        </p>
+
+        <div class="table-responsive">
+
+            <table class="table table-hover align-middle">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>No</th>
+                        <th>Time</th>
+                        <th>Activity</th>
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>2026-07-21 08:15:01</td>
+
+                        <td>
+
+                            User Login
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-success">
+
+                                Success
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>2026-07-21 08:15:05</td>
+
+                        <td>
+
+                            Dashboard Access
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-success">
+
+                                Success
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>2026-07-21 08:17:42</td>
+
+                        <td>
+
+                            Profile Viewed
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-success">
+
+                                Success
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>4</td>
+
+                        <td>2026-07-21 08:19:11</td>
+
+                        <td>
+
+                            Monitoring Viewed
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-success">
+
+                                Success
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>5</td>
+
+                        <td>2026-07-21 08:22:20</td>
+
+                        <td>
+
+                            Logout
+
+                        </td>
+
+                        <td>
+
+                            <span class="badge bg-danger">
+
+                                End Session
+
+                            </span>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="row">
+
+    <div class="col-lg-6">
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <i class="bi bi-bar-chart-fill"></i>
+
+                Activity Summary
+
+            </div>
+
+            <div class="card-body">
+
+                <table class="table">
+
+                    <tr>
+
+                        <th>Total Activity</th>
+
+                        <td>5</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Successful Login</th>
+
+                        <td>1</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Dashboard Access</th>
+
+                        <td>1</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Profile Access</th>
+
+                        <td>1</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <th>Monitoring Access</th>
+
+                        <td>1</td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-6">
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <i class="bi bi-shield-check"></i>
+
+                Audit Information
+
+            </div>
+
+            <div class="card-body">
+
+                <div class="alert alert-success">
+
+                    Semua aktivitas pengguna berhasil direkam oleh sistem.
+
+                </div>
+
+                <ul class="list-group">
+
+                    <li class="list-group-item">
+
+                        ✔ Login Authentication Recorded
+
+                    </li>
+
+                    <li class="list-group-item">
+
+                        ✔ Dashboard Access Logged
+
+                    </li>
+
+                    <li class="list-group-item">
+
+                        ✔ User Navigation Recorded
+
+                    </li>
+
+                    <li class="list-group-item">
+
+                        ✔ Logout Activity Saved
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
